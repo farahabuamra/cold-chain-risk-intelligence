@@ -9,4 +9,4 @@ Companion material for the YouTube walkthrough "The shipment that looked fine...
   - `S0020_*`: shipment S0020 with the missing reading replaced by ambient temperature.
   - `gcc_route_map.png`: the 12 cities and 56 routes.
 
-Video link: _add the YouTube URL here after publishing_.
+Video link: https://youtu.be/ZAxlQvxwuAU
