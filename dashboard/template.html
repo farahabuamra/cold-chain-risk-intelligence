@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cold Chain Risk Intelligence (GCC)</title>
+<style>
+:root{--navy:#142841;--cream:#FFEED2;--slate:#798DA6;--burg:#490B1A;--card:rgba(255,238,210,.06)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--navy);color:var(--cream);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.45}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 18px 48px}
+h1{font-size:clamp(24px,4vw,36px);margin:0 0 6px}
+h2{font-size:18px;margin:0 0 4px}
+.sub{color:var(--slate);margin:0 0 16px}
+.banner{background:var(--cream);color:var(--burg);border-radius:12px;padding:10px 16px;font-weight:600;margin:14px 0 18px}
+.filters{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:16px}
+label{font-size:13px;color:var(--slate);display:flex;flex-direction:column;gap:4px}
+select{background:var(--navy);color:var(--cream);border:2px solid var(--slate);border-radius:10px;padding:8px 12px;font-size:15px}
+.grid{display:grid;gap:16px}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:16px}
+.two{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));margin-bottom:16px}
+.card{background:var(--card);border:2px solid rgba(121,141,166,.55);border-radius:18px;padding:16px 18px;min-width:0}
+.kpi .v{font-size:34px;font-weight:800;line-height:1.1}
+.kpi .l{color:var(--slate);font-size:13px}
+.note{color:var(--slate);font-size:13px;margin:8px 0 0}
+svg{width:100%;height:auto;display:block}
+svg text{fill:var(--cream);font-family:inherit}
+.dim{fill:var(--slate)!important}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid rgba(121,141,166,.4)}
+th{color:var(--slate);font-weight:600}
+.pill{display:inline-block;background:var(--cream);color:var(--burg);border-radius:999px;padding:1px 10px;font-weight:700;font-size:12px}
+.scroll{overflow-x:auto}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;margin-top:8px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+footer{margin-top:28px;color:var(--slate);font-size:13px}
+a{color:var(--cream)}
+.btn{background:transparent;color:var(--cream);border:2px solid var(--slate);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px}
+.btn:hover{background:rgba(255,238,210,.12)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Pharmaceutical Cold Chain Risk Intelligence</h1>
+  <p class="sub">12 GCC cities &middot; 500 shipments &middot; 31,690 hourly readings &middot; risk tiers from the PTRS score</p>
+  <div class="banner">Synthetic shipment data. Real ERA5 weather. This dashboard demonstrates a methodology and does not describe real operations.</div>
+
+  <div class="filters">
+    <label>Product category<select id="fp"></select></label>
+    <label>Cold chain<select id="fc"><option value="all">All</option><option value="yes">Cold chain only</option><option value="no">Non cold chain</option></select></label>
+  </div>
+
+  <div class="grid kpis" id="kpis"></div>
+
+  <div class="grid two">
+    <div class="card"><h2>Shipments by risk tier</h2><p class="sub" style="margin:0 0 6px">Classified by the worst hour of the trip</p><div id="tiers"></div></div>
+    <div class="card"><h2>What are the RED flags made of?</h2><p class="sub" style="margin:0 0 6px">Missing sensor readings were filled with air temperature before scoring</p><div id="basis"></div>
+      <p class="note">Counted on the already-scored hourly data. The pipeline was not re-scored without the substitution, so the real effect may be larger.</p></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Shipment explorer</h2>
+    <div class="filters" style="margin:8px 0 6px">
+      <label>Shipment<select id="fs"></select></label>
+      <button class="btn" data-s="S0131">S0131: real spike</button>
+      <button class="btn" data-s="S0020">S0020: missing reading</button>
+    </div>
+    <div id="sinfo" class="sub" style="margin:4px 0 8px"></div>
+    <div id="schart"></div>
+    <div class="legend"><span><i class="sw" style="background:var(--slate);opacity:.45"></i>Required range</span><span><i class="sw" style="background:var(--slate)"></i>Outside air</span><span><i class="sw" style="background:var(--cream)"></i>Sensor reading</span><span><i class="sw" style="border:2px solid var(--cream)"></i>Missing reading (value filled with air temperature)</span></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Route risk: share of RED shipments</h2>
+    <p class="sub" style="margin:0 0 8px">Origin (rows) to destination (columns). Brighter means more RED. Routes carry __NRANGE__ shipments each, so small routes are only illustrative.</p>
+    <div class="scroll" id="heat"></div>
+  </div>
+
+  <div class="card">
+    <h2>Operational protocols (modelled)</h2>
+    <p class="sub" style="margin:0 0 8px">Cost multipliers are modelled, not real costs.</p>
+    <div class="scroll" id="prot"></div>
+  </div>
+
+  <footer>
+    Weather: ERA5 reanalysis via Open-Meteo (CC BY 4.0), contains modified Copernicus Climate Change Service information. Source, caveats and reproduction steps are in the repository README and <code>docs/DATA_SOURCES_AND_CAVEATS.md</code>.
+  </footer>
+</div>
+
+<script>
+const D=__DATA__;
+const TIERS=D.tiers, S=D.ships;
+const TC={GREEN:'#B9C6D6',YELLOW:'#798DA6',ORANGE:'#3F5A7C',RED:'#FFEED2'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const LBL={vaccine:'Vaccine',biologic:'Biologic',insulin:'Insulin',small_molecule:'Small molecule'};
+const lab=p=>LBL[p]||p;
+
+// filters
+const prods=[...new Set(S.map(s=>s.p))].sort();
+$('fp').innerHTML='<option value="all">All</option>'+prods.map(p=>`<option value="${p}">${lab(p)}</option>`).join('');
+function cur(){const p=$('fp').value,c=$('fc').value;return S.filter(s=>(p==='all'||s.p===p)&&(c==='all'||(c==='yes')===s.c))}
+
+function kpis(L){
+  const n=L.length,red=L.filter(s=>s.w==='RED').length;
+  const mo=L.filter(s=>s.b==='missing_only').length;
+  const up=n?L.reduce((a,s)=>a+s.cm,0)/n-1:0;
+  const items=[[n,'Shipments'],[n?(100*red/n).toFixed(1)+'%':'0%','RED shipments ('+red+')'],[mo,'RED where all RED hours are on missing readings'],[(100*up).toFixed(1)+'%','Average protocol cost uplift (modelled)']];
+  $('kpis').innerHTML=items.map(([v,l])=>`<div class="card kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+}
+function bars(L){
+  const c=TIERS.map(t=>L.filter(s=>s.w===t).length),mx=Math.max(1,...c);
+  let h='<svg viewBox="0 0 520 250">';
+  c.forEach((v,i)=>{const w=v/mx*360,y=14+i*58;
+    h+=`<text x="0" y="${y+28}" font-size="15" font-weight="700">${TIERS[i]}</text><rect x="95" y="${y}" width="${Math.max(2,w)}" height="38" rx="8" fill="${TC[TIERS[i]]}"><title>${TIERS[i]}: ${v}</title></rect><text x="${100+w}" y="${y+27}" font-size="17" font-weight="800">${v}</text>`});
+  $('tiers').innerHTML=h+'</svg>';
+}
+function basis(L){
+  const R=L.filter(s=>s.w==='RED');const k={missing_only:0,mixed:0,real_only:0};R.forEach(s=>k[s.b]++);
+  const tot=R.length||1;const parts=[['missing_only','All RED hours on missing readings','#FFEED2','#142841'],['mixed','Mixed','#798DA6','#142841'],['real_only','Real readings only','#3F5A7C','#FFEED2']];
+  let x=0,h='<svg viewBox="0 0 520 200">';
+  parts.forEach(([key,name,col,tc])=>{const w=k[key]/tot*500;
+    h+=`<rect x="${10+x}" y="30" width="${Math.max(0,w)}" height="70" fill="${col}"><title>${name}: ${k[key]}</title></rect>`;
+    if(w>34)h+=`<text x="${10+x+w/2}" y="76" text-anchor="middle" font-size="26" font-weight="800" style="fill:${tc}">${k[key]}</text>`;x+=w});
+  h+=`<text x="10" y="20" font-size="14" class="dim">${R.length} RED shipments</text>`;
+  let ly=125;parts.forEach(([key,name,col])=>{h+=`<rect x="10" y="${ly-11}" width="13" height="13" rx="3" fill="${col}"/><text x="30" y="${ly}" font-size="14">${name}: ${k[key]}</text>`;ly+=24});
+  $('basis').innerHTML=h+'</svg>';
+}
+function heat(L){
+  const cs=[...new Set(S.flatMap(s=>[s.o,s.d]))].sort();
+  const m={};L.forEach(s=>{const k=s.o+'|'+s.d;(m[k]=m[k]||{n:0,r:0});m[k].n++;if(s.w==='RED')m[k].r++});
+  const cw=64,ch=34,ox=120,oy=92,W=ox+cs.length*cw+10,H=oy+cs.length*ch+10;
+  let h=`<svg viewBox="0 0 ${W} ${H}" style="min-width:760px">`;
+  cs.forEach((c,j)=>{h+=`<text transform="translate(${ox+j*cw+cw/2},${oy-8}) rotate(-45)" font-size="13">${esc(c)}</text>`});
+  cs.forEach((o,i)=>{h+=`<text x="${ox-8}" y="${oy+i*ch+ch/2+5}" text-anchor="end" font-size="13">${esc(o)}</text>`;
+    cs.forEach((d,j)=>{const c=m[o+'|'+d];const x=ox+j*cw,y=oy+i*ch;
+      if(!c)h+=`<rect x="${x}" y="${y}" width="${cw-3}" height="${ch-3}" rx="5" fill="#798DA6" opacity=".12"/>`;
+      else{const f=c.r/c.n;h+=`<rect x="${x}" y="${y}" width="${cw-3}" height="${ch-3}" rx="5" fill="#FFEED2" opacity="${(.12+.88*f).toFixed(2)}"><title>${esc(o)} to ${esc(d)}: ${c.r} of ${c.n} RED</title></rect><text x="${x+cw/2-1}" y="${y+ch/2+4}" text-anchor="middle" font-size="12" font-weight="700" style="fill:${f>.55?'#490B1A':'#FFEED2'}">${c.r}/${c.n}</text>`}})});
+  $('heat').innerHTML=h+'</svg>';
+}
+function prot(L){
+  const order=['Critical','High','Medium','Low'];const g={};
+  L.forEach(s=>{(g[s.pr]=g[s.pr]||{n:0,pn:s.pn,cm:s.cm}).n++});
+  const rows=order.filter(k=>g[k]).map(k=>`<tr><td><span class="pill">${k}</span></td><td>${esc(g[k].pn)}</td><td>x${g[k].cm}</td><td>${g[k].n}</td><td>${(100*g[k].n/(L.length||1)).toFixed(1)}%</td></tr>`).join('');
+  $('prot').innerHTML=`<table><tr><th>Priority</th><th>Protocol</th><th>Cost multiplier</th><th>Shipments</th><th>Share</th></tr>${rows}</table>`;
+}
+function render(){const L=cur();kpis(L);bars(L);basis(L);heat(L);prot(L)}
+$('fp').onchange=$('fc').onchange=render;
+
+// explorer
+$('fs').innerHTML=S.map(s=>`<option value="${s.id}">${s.id} (${lab(s.p)}, ${esc(s.o)} to ${esc(s.d)})</option>`).join('');
+function explore(id){
+  $('fs').value=id;const s=S.find(x=>x.id===id),r=D.series[id];
+  const T=r.t.map(v=>v/10),A=r.a.map(v=>v/10),M=new Set(r.m),n=T.length;
+  const W=960,H=380,l=56,rr=14,t=14,b=44;const ymax=Math.max(45,Math.ceil((Math.max(...A,...T)+2)/5)*5);
+  const X=i=>l+i/(Math.max(1,n-1))*(W-l-rr),Y=v=>t+(1-v/ymax)*(H-t-b);
+  let h=`<svg viewBox="0 0 ${W} ${H}">`;
+  for(let v=0;v<=ymax;v+=10)h+=`<line x1="${l}" x2="${W-rr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#798DA6" opacity=".22"/><text x="${l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" class="dim">${v}</text>`;
+  const step=n>80?20:n>40?10:5;for(let i=0;i<n;i+=step)h+=`<text x="${X(i)}" y="${H-24}" text-anchor="middle" font-size="12" class="dim">${i}</text>`;
+  h+=`<text x="${(l+W-rr)/2}" y="${H-4}" text-anchor="middle" font-size="12" class="dim">Hour of transit</text><text transform="translate(14,${(t+H-b)/2}) rotate(-90)" text-anchor="middle" font-size="12" class="dim">Temperature (C)</text>`;
+  h+=`<rect x="${l}" y="${Y(s.hi)}" width="${W-l-rr}" height="${Y(s.lo)-Y(s.hi)}" fill="#798DA6" opacity=".38"/>`;
+  h+=`<polyline fill="none" stroke="#798DA6" stroke-width="2.5" points="${A.map((v,i)=>X(i)+','+Y(v)).join(' ')}"/>`;
+  let seg=[];const flush=()=>{if(seg.length)h+=`<polyline fill="none" stroke="#FFEED2" stroke-width="2.5" points="${seg.join(' ')}"/>`;seg=[]};
+  T.forEach((v,i)=>{if(M.has(i))flush();else seg.push(X(i)+','+Y(v))});flush();
+  T.forEach((v,i)=>{if(M.has(i))h+=`<circle cx="${X(i)}" cy="${Y(v)}" r="9" fill="#142841" stroke="#FFEED2" stroke-width="3"><title>Hour ${i}: no sensor reading. Value filled with air temperature (${v.toFixed(1)} C)</title></circle>`;
+    else{const out=v<s.lo||v>s.hi;h+=`<circle cx="${X(i)}" cy="${Y(v)}" r="${out&&v>s.hi+3?7:3.2}" fill="#FFEED2"${out&&v>s.hi+3?' stroke="#142841" stroke-width="2"':''}><title>Hour ${i}: ${v.toFixed(1)} C</title></circle>`}});
+  $('schart').innerHTML=h+'</svg>';
+  const inr=T.filter((v,i)=>!M.has(i)&&v>=s.lo&&v<=s.hi).length;
+  $('sinfo').innerHTML=`${lab(s.p)} &middot; ${esc(s.o)} to ${esc(s.d)} &middot; ${s.th} h &middot; required ${s.lo}-${s.hi} C &middot; <span class="pill">${s.w}</span> &middot; ${inr} of ${n} readings in range &middot; ${r.m.length} missing &middot; protocol: ${esc(s.pn)}`;
+}
+$('fs').onchange=e=>explore(e.target.value);
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>explore(b.dataset.s));
+render();explore('S0131');
+</script>
+</body>
+</html>
