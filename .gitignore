@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# R / OS / editor
+.Rhistory
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# DuckDB temp files
+*.duckdb.wal
+*.tmp
+
+# Secrets
+.env
+
+# Large exports (publish the video on YouTube instead)
+*.mp4
+*.mov

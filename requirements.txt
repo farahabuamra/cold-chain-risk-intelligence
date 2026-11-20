@@ -1,0 +1,9 @@
+# Needed for analysis/verify_findings.py
+pandas>=2.2
+# Needed to re-run the full pipeline (scripts/ to be added)
+numpy>=1.26
+duckdb>=1.4
+requests>=2.31
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
