@@ -1,0 +1,30 @@
+=== Dataset ===
+shipments: 500 | telemetry readings: 31,690
+missing readings: 616 (1.94%)
+shipments with at least one missing reading: 64.6%
+
+=== Effect of substituting ambient temperature for missing readings ===
+mean risk score, missing readings : 0.311
+mean risk score, actual readings  : 0.123
+ratio: 2.53x
+missing rows whose telemetry_temp equals ambient_temp (substituted): 100.0%
+
+=== RED shipments (all product types) ===
+RED shipments: 122 of 500 (24.4%)
+  all RED hours on missing (substituted) readings : 39
+  RED hours on real readings only                  : 23
+  mixed                                            : 60
+caveat: counted on the already-scored hourly table; NOT re-scored without the substitution,
+        so the true effect may be larger (the EWMA carries elevated risk into later hours).
+RED shipments with exactly one RED hour: 34
+cross-check with Dim_Shipment.worst_category: 122 RED
+
+=== Example shipment S0131 (vaccine) ===
+readings: 56 | within 2-8 C: 54 | missing: 0
+mean temp: 5.29 C
+max reading: 24.84 C at hour 47; next hour: 2.47 C
+worst category: 3 (3 = RED)
+
+=== Example shipment S0020 (insulin, Sharjah -> Dubai) ===
+              recorded_at  telemetry_temp  ambient_temp risk_category
+2025-06-26T06:00:00+00:00            37.0          37.0           RED
