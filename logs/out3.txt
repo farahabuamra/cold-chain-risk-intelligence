@@ -1,0 +1,88 @@
+
+================================================================================
+  LAYER 2 - SYNTHETIC LOGISTICS + CLEANING
+================================================================================
+  Telemetry null rate: 2.0% (PDR 98.5% -> 1.5% loss, conservatively 2%)
+  Excursion rate: 20% industry avg, 0.3% UAE best
+  Shipments: 500
+
+================================================================================
+  [1] Loading weather data
+================================================================================
+  12 cities loaded
+
+================================================================================
+  [2] Generating shipments
+================================================================================
+  500 shipments (176 cold chain, 324 non-cold chain)
+
+================================================================================
+  [3] Generating telemetry with 2.0% null injection
+================================================================================
+    ... 100/500 shipments processed (5931 readings)
+    ... 200/500 shipments processed (12774 readings)
+    ... 300/500 shipments processed (18960 readings)
+    ... 400/500 shipments processed (25258 readings)
+  31690 readings, 616 nulls (1.94%)
+
+================================================================================
+  [4] Cleaning pipeline
+================================================================================
+
+================================================================================
+  [CLEANING] Telemetry Cleaning Pipeline
+================================================================================
+  Null detection: 616/31690 (1.94%) [target: 2.00%]
+  Shipment completeness: 500 total, 0 low-confidence (<90%)
+  Mean completeness: 98.12%
+  Excursions: 22200/31074 (71.44%)
+
+================================================================================
+  [5] Writing to DuckDB
+================================================================================
+
+================================================================================
+  [DuckDB] Writing to database
+================================================================================
+  logistics_shipments: 500 rows
+  logistics_telemetry: 31690 rows
+  cleaning_log: 3 rows
+  shipment_completeness: 500 rows
+
+================================================================================
+  [RESULTS] Layer 2 - Summary Tables
+================================================================================
+
+--- Table 1 - Telemetry Overview
+  Total=31690 Nulls=616 Null%=1.94% Excursions=22200 Exc%=71.44%
+
+--- Table 2 - Shipment Completeness
+  OK           | 500 shipments | avg_comp=98.12% | avg_exc=44.40
+
+--- Table 3 - Excursions by Product Category
+  small_molecule       | 20277 readings | 20017 exc |  98.72%
+  biologic             |  4770 readings |  992 exc |  20.80%
+  insulin              |  2598 readings |  540 exc |  20.79%
+  vaccine              |  3429 readings |  651 exc |  18.99%
+
+--- Table 4 - Top Origins
+  Dammam_Saudi_Arabia            |  49 shipments
+  Riyadh_Saudi_Arabia            |  48 shipments
+  Jeddah_Saudi_Arabia            |  47 shipments
+  Manama_Bahrain                 |  47 shipments
+  Muscat_Oman                    |  46 shipments
+
+--- Table 5 - Cleaning Log
+  null_detection            | in=31690 out=31690 nulls= 616 | flagged, not removed
+  low_confidence_flag       | in=  500 out=  500 nulls=   0 | flagged shipments <90% complete
+  excursion_flagged         | in=31690 out=31690 nulls=22200 | flagged excursions
+
+--- Table 6 - Cold Chain vs Non-Cold Chain
+  Non-cold chain (15-25C)   | shipments=324 | readings=20277 | avg_temp=31.62C | exc_rate=98.72%
+  Cold chain (2-8C)         | shipments=176 | readings=10797 | avg_temp=7.44C | exc_rate=20.22%
+
+  DB: D:\OpenCode\data\cold_chain.duckdb
+
+================================================================================
+  LAYER 2 - COMPLETE
+================================================================================

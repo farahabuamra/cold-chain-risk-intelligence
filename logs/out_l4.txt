@@ -1,0 +1,48 @@
+
+================================================================================
+  LAYER 4 - OUTPUT & VISUALISATION (Tableau-Ready)
+================================================================================
+
+================================================================================
+  [1] Loading risk_scored + shipments
+================================================================================
+  risk_scored: 31690 rows
+  shipments:   500 rows
+
+================================================================================
+  [2] Building route risk matrix
+================================================================================
+  Saved: D:\OpenCode\data\processed\tableau_route_risk_matrix.csv (56 routes)
+  Columns: ['origin_city', 'destination_city', 'total_shipments', 'red_shipments', 'orange_shipments', 'yellow_shipments', 'green_shipments', 'avg_ptrs', 'max_ptrs_route', 'avg_transit_hours', 'cold_chain_pct', 'avg_risk_score', 'red_pct', 'orange_pct', 'yellow_pct', 'green_pct', 'heatmap_score']
+
+--- Top 5 riskiest routes:
+    Dammam_Saudi_Arabia          -> Kuwait City_Kuwait           | shipments= 5 | heatmap= 89.5 | red= 80.0% | avg_ptrs=0.175
+    Dubai_UAE                    -> Dammam_Saudi_Arabia          | shipments= 4 | heatmap= 82.2 | red= 75.0% | avg_ptrs=0.089
+    Medina_Saudi_Arabia          -> Mecca_Saudi_Arabia           | shipments= 6 | heatmap= 79.1 | red= 66.7% | avg_ptrs=0.137
+    Muscat_Oman                  -> Dammam_Saudi_Arabia          | shipments= 9 | heatmap= 72.0 | red= 55.6% | avg_ptrs=0.142
+    Kuwait City_Kuwait           -> Manama_Bahrain               | shipments= 3 | heatmap= 69.4 | red= 33.3% | avg_ptrs=0.128
+
+================================================================================
+  [3] Building operational protocol table
+================================================================================
+  Saved: D:\OpenCode\data\processed\tableau_operational_protocols.csv (500 shipments)
+
+--- Sample RED protocols:
+    S0493 | biologic        | RED      | PTRS=0.578 | حجر صحي إجباري — Quarantine Hold
+    S0468 | insulin         | RED      | PTRS=0.736 | حجر صحي إجباري — Quarantine Hold
+    S0048 | vaccine         | RED      | PTRS=0.679 | حجر صحي إجباري — Quarantine Hold
+
+================================================================================
+  [4] Cost impact summary
+================================================================================
+    RED     : 122 shipments | cost_mult=2.50x | +150% operating cost
+    ORANGE  :  16 shipments | cost_mult=1.50x | +50% operating cost
+    YELLOW  : 351 shipments | cost_mult=1.05x | +5% operating cost
+    GREEN   :  11 shipments | cost_mult=1.00x | +0% operating cost
+
+  Estimated operational cost increase vs baseline: +42.1%
+  (Protocol-triggered interventions on 500 shipments)
+
+================================================================================
+  LAYER 4 - COMPLETE
+================================================================================

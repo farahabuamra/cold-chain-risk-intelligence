@@ -1,0 +1,92 @@
+
+================================================================================
+  LAYER 3 - PTRS RISK SCORING + VALIDATION
+================================================================================
+  EWMA: cold chain lambda=0.8647, non-cold lambda=0.3935
+
+================================================================================
+  [1] Loading weather + telemetry data
+================================================================================
+  Weather lookup: 12 cities, 35136 hour-keys
+  City timezone offsets: {'Abu Dhabi_UAE': 14400, 'Dammam_Saudi_Arabia': 10800, 'Doha_Qatar': 10800, 'Dubai_UAE': 14400, 'Jeddah_Saudi_Arabia': 10800, 'Kuwait City_Kuwait': 10800, 'Manama_Bahrain': 10800, 'Mecca_Saudi_Arabia': 10800, 'Medina_Saudi_Arabia': 10800, 'Muscat_Oman': 14400, 'Riyadh_Saudi_Arabia': 10800, 'Sharjah_UAE': 14400}
+
+================================================================================
+  [2] PTRS pipeline: JOIN weather + telemetry + compute risk
+================================================================================
+  Shipments: 500, Telemetry: 31690
+  Weather lookups failed: 652/31690 (2.06%)
+
+================================================================================
+  [3] Validation engine
+================================================================================
+
+================================================================================
+  [VALIDATION] PTRS Validation Engine
+================================================================================
+  [PASS] All PTRS components within expected bounds:
+    PTRS         | actual [0.0000, 0.9320] | expected [0.0, 1.0] | OK
+    R_instant    | actual [0.0000, 1.0000] | expected [0.0, 1.0] | OK
+    T_risk       | actual [0.0000, 0.8928] | expected [0.0, 1.0] | OK
+    H_risk       | actual [0.0000, 0.1950] | expected [0.0, 0.2] | OK
+    S_risk       | actual [0.0000, 0.1312] | expected [0.0, 0.15] | OK
+
+--- Classification Distribution
+    GREEN   :  16523 (52.14%)
+    YELLOW  :  13338 (42.09%)
+    ORANGE  :   1290 ( 4.07%)
+    RED     :    539 ( 1.70%)
+  [PASS] All 4 categories populated.
+
+--- Cold Chain vs Non-Cold Chain PTRS
+    Cold chain PTRS     : mean=0.1310, median=0.0779
+    Non-cold chain PTRS : mean=0.1247, median=0.1150
+  [INFO] Cold chain PTRS mean=0.1310 vs Non-cold=0.1247
+         Expected: similar magnitude — cold chain has higher PSW but active cooling;
+         non-cold has lower PSW but no cooling and tracks ambient GCC temps.
+
+--- UAE vs Non-UAE Routes
+    UAE routes PTRS     : mean=0.0982
+    Non-UAE routes PTRS : mean=0.1312
+    Expected: UAE < Non-UAE (best-practice infrastructure)
+
+--- Missing Weather Impact
+    Readings with missing weather: 652
+    Their PTRS: mean=0.0539
+
+--- Per-Shipment Worst Classification
+    GREEN   :   11 shipments ( 2.20%)
+    YELLOW  :  489 shipments (97.80%)
+    ORANGE  :    0 shipments ( 0.00%)
+    RED     :    0 shipments ( 0.00%)
+
+--- Null Telemetry Handling
+    Null readings          : 616
+    Null PTRS mean         : 0.3113
+    Non-null PTRS mean     : 0.1232
+
+--- Validation Summary
+  All assertions passed. PTRS engine is stable.
+
+================================================================================
+  [SAVE] Writing results
+================================================================================
+  DuckDB: risk_scored (31690 rows)
+  CSV   : D:\OpenCode\data\processed\risk_scored_sample.csv (5000 rows)
+
+--- Shipment-level summary table
+  CSV   : shipment_risk_summary.csv (500 shipments)
+
+================================================================================
+  [4] Sample output
+================================================================================
+
+--- Sample: First 5 scored telemetry rows
+  S0000 | 2025-07-24T06:00:00+00:00 | Doha_Qatar | vaccine | 21.96 | 41.0 | 0.5088 | 0.0 | 0.0725 | 0.5813 | 0.5813 | RED
+  S0000 | 2025-07-24T07:00:00+00:00 | Doha_Qatar | vaccine | 7.1 | 43.0 | 0.0 | 0.0 | 0.1026 | 0.1026 | 0.1674 | YELLOW
+  S0000 | 2025-07-24T08:00:00+00:00 | Doha_Qatar | vaccine | 5.59 | 44.0 | 0.0 | 0.0 | 0.1118 | 0.1118 | 0.1193 | YELLOW
+  S0000 | 2025-07-24T09:00:00+00:00 | Doha_Qatar | vaccine | 6.25 | 43.5 | 0.0 | 0.0 | 0.1155 | 0.1155 | 0.116 | YELLOW
+  S0000 | 2025-07-24T10:00:00+00:00 | Doha_Qatar | vaccine | 5.6 | 42.5 | 0.0 | 0.0 | 0.1135 | 0.1135 | 0.1138 | YELLOW
+
+================================================================================
+  LAYER 3 - COMPLETE
+================================================================================
