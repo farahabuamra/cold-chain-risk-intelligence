@@ -1,0 +1,501 @@
+shipment_id,transit_hours,total_hours,missing_hours,max_PTRS,mean_PTRS,cost_multiplier,worst_category,priority,protocol_name
+S0000,95,95,0,0.5813,0.1474652631578947,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0001,24,24,0,0.2107,0.1501083333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0002,71,71,2,0.6923,0.1287014084507042,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0003,102,102,0,0.2483,0.1424813725490196,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0004,19,19,0,0.1673,0.1231473684210526,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0005,21,21,0,0.1396,0.0742619047619047,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0006,46,46,1,0.2939,0.1945913043478261,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0007,14,14,0,0.1488,0.1120285714285714,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0008,67,67,2,0.2486,0.1191343283582089,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0009,87,87,1,0.2598,0.1440229885057471,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0010,49,49,2,0.7877,0.2300408163265306,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0011,29,29,0,0.19,0.1069137931034482,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0012,20,20,0,0.1122,0.044685,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0013,121,121,1,0.637,0.1485545454545454,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0014,51,51,1,0.2197,0.1389235294117647,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0015,103,103,1,0.1875,0.0857388349514563,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0016,97,97,2,0.1888,0.1055659793814433,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0017,15,15,0,0.1129,0.0467533333333333,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0018,58,58,0,0.2491,0.1583948275862068,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0019,33,33,0,0.1599,0.078960606060606,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0020,27,27,1,0.5996,0.1235888888888888,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0021,20,20,2,0.169,0.098035,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0022,34,34,1,0.1719,0.0786941176470588,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0023,74,74,1,0.5274,0.1724256756756756,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0024,60,60,0,0.306,0.184665,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0025,88,88,2,0.2395,0.1207761363636363,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0026,75,75,1,0.2036,0.1037853333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0027,68,68,2,0.6979,0.1286735294117647,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0028,109,109,3,0.1755,0.0969082568807339,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0029,52,52,3,0.8601,0.2320173076923077,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0030,24,24,2,0.1893,0.104825,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0031,17,17,0,0.2522,0.1265705882352941,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0032,103,103,8,0.1968,0.0689116504854368,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0033,22,22,2,0.1778,0.1045590909090909,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0034,117,117,1,0.5933,0.1317264957264957,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0035,38,38,0,0.1944,0.1276026315789473,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0036,35,35,1,0.1754,0.0889542857142857,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0037,123,123,2,0.2664,0.1445317073170731,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0038,10,10,0,0.1701,0.11379,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0039,42,42,3,0.2442,0.1549428571428571,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0040,46,46,1,0.5721,0.0489304347826086,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0041,99,99,2,0.7727,0.1702181818181818,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0042,34,34,0,0.1823,0.1054029411764705,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0043,67,67,0,0.2029,0.1354671641791044,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0044,30,30,3,0.198,0.1147866666666666,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0045,63,63,2,0.1754,0.0800746031746031,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0046,40,40,0,0.1599,0.0857025,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0047,28,28,0,0.3079,0.063975,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0048,52,52,1,0.679,0.1921730769230769,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0049,90,90,1,0.273,0.14434,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0050,122,122,2,0.2227,0.1136885245901639,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0051,127,127,2,0.3117,0.1719070866141732,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0052,39,39,2,0.1951,0.0920589743589743,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0053,30,30,0,0.1735,0.0892533333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0054,118,118,4,0.6387,0.1512415254237288,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0055,80,80,2,0.1728,0.08139625,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0056,74,74,2,0.6342,0.107554054054054,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0057,55,55,2,0.2821,0.1807072727272727,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0058,78,78,2,0.2556,0.1258038461538461,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0059,12,12,0,0.1714,0.1208166666666666,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0060,129,129,4,0.7651,0.1977627906976744,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0061,99,99,2,0.2981,0.1669525252525252,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0062,121,121,5,0.2791,0.1502338842975206,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0063,12,12,0,0.1532,0.104225,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0064,35,35,0,0.1854,0.1113714285714285,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0065,25,25,0,0.6486,0.1040199999999999,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0066,116,116,0,0.1822,0.0926629310344827,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0067,23,23,1,0.1866,0.1034652173913043,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0068,72,72,1,0.3227,0.1509652777777778,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0069,48,48,1,0.292,0.1866270833333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0070,56,56,0,0.1902,0.0869517857142857,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0071,46,46,2,0.712,0.1728086956521739,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0072,80,80,1,0.6668,0.154585,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0073,26,26,2,0.2537,0.1278038461538461,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0074,103,103,4,0.1836,0.0888902912621359,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0075,39,39,0,0.14,0.0954025641025641,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0076,9,9,0,0.0,0.0,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0077,52,52,0,0.2461,0.1304384615384615,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0078,29,29,1,0.1825,0.1335448275862069,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0079,92,92,0,0.2685,0.1419510869565217,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0080,11,11,0,0.1172,0.0854090909090909,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0081,28,28,0,0.2831,0.1788142857142857,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0082,43,43,1,0.5655,0.1917697674418604,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0083,17,17,1,0.1251,0.0719588235294117,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0084,103,103,1,0.2747,0.1586699029126213,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0085,42,42,0,0.2871,0.1331309523809523,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0086,77,77,2,0.1871,0.0918831168831168,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0087,91,91,3,0.188,0.0862703296703296,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0088,56,56,2,0.2353,0.1428785714285714,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0089,26,26,0,0.1122,0.0375807692307692,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0090,29,29,0,0.1713,0.1402137931034482,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0091,79,79,2,0.182,0.0973075949367088,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0092,56,56,1,0.6625,0.1774946428571428,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0093,104,104,3,0.6242,0.1912903846153846,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0094,124,124,4,0.199,0.0998387096774193,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0095,26,26,0,0.1996,0.1230076923076923,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0096,113,113,3,0.2658,0.1727530973451327,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0097,99,99,1,0.4891,0.1253555555555555,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0098,37,37,1,0.1955,0.1118486486486486,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0099,14,14,0,0.185,0.1341642857142857,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0100,37,37,0,0.344,0.1156702702702702,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0101,30,30,0,0.1866,0.0685233333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0102,35,35,0,0.1865,0.1026685714285714,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0103,133,133,1,0.5308,0.1120654135338345,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0104,70,70,0,0.1669,0.0982671428571428,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0105,79,79,2,0.2336,0.137506329113924,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0106,15,15,0,0.1167,0.0348133333333333,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0107,66,66,0,0.6533,0.2285196969696969,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0108,104,104,3,0.3376,0.1456740384615384,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0109,31,31,0,0.1688,0.0965967741935483,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0110,110,110,3,0.2236,0.1014381818181818,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0111,120,120,5,0.7568,0.0817208333333333,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0112,50,50,0,0.2155,0.130958,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0113,50,50,0,0.2789,0.173382,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0114,30,30,0,0.21,0.1427533333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0115,115,115,3,0.304,0.1840486956521739,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0116,65,65,0,0.5752,0.1568138461538461,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0117,66,66,1,0.2942,0.1845454545454545,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0118,100,100,3,0.617,0.124765,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0119,78,78,0,0.1569,0.0867089743589743,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0120,44,44,0,0.528,0.1702159090909091,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0121,79,79,2,0.219,0.1254202531645569,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0122,94,94,1,0.149,0.0522521276595744,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0123,17,17,1,0.6856,0.1222235294117647,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0124,30,30,3,0.2401,0.12222,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0125,18,18,0,0.1572,0.1093277777777777,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0126,111,111,4,0.1847,0.1006504504504504,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0127,78,78,4,0.6932,0.1845525641025641,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0128,63,63,2,0.2162,0.1266492063492063,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0129,68,68,0,0.2306,0.1349323529411764,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0130,105,105,0,0.2896,0.1653295238095238,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0131,56,56,0,0.5561,0.0579303571428571,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0132,77,77,0,0.5445,0.1222064935064935,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0133,75,75,2,0.1907,0.087788,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0134,36,36,0,0.6473,0.1275472222222222,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0135,75,75,0,0.6261,0.1260493333333333,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0136,76,76,2,0.5818,0.1738249999999999,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0137,74,74,1,0.2541,0.1260945945945946,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0138,7,7,0,0.0673,0.0193428571428571,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0139,107,107,1,0.6047,0.1235803738317757,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0140,29,29,2,0.784,0.0891655172413793,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0141,17,17,0,0.1642,0.1091058823529411,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0142,136,136,4,0.2887,0.1833279411764705,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0143,85,85,1,0.5144,0.1382294117647058,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0144,75,75,1,0.6528,0.1570586666666666,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0145,47,47,1,0.5962,0.1304489361702127,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0146,36,36,1,0.5799,0.0931277777777777,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0147,94,94,1,0.1912,0.0895042553191489,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0148,82,82,1,0.2697,0.1168280487804878,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0149,137,137,4,0.2936,0.1395321167883211,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0150,123,123,5,0.7793,0.2323032520325203,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0151,112,112,2,0.191,0.0922919642857142,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0152,77,77,0,0.5776,0.1017337662337662,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0153,27,27,1,0.1656,0.1246407407407407,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0154,50,50,0,0.4794,0.0995619999999999,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0155,37,37,1,0.1838,0.105,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0156,116,116,1,0.2846,0.1613793103448275,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0157,77,77,1,0.2273,0.1128662337662337,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0158,138,138,3,0.1892,0.0897891304347826,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0159,93,93,1,0.238,0.1332989247311828,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0160,69,69,2,0.6582,0.1666405797101449,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0161,38,38,0,0.2031,0.1224447368421052,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0162,106,106,4,0.2792,0.1504264150943396,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0163,76,76,2,0.2813,0.1888328947368421,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0164,100,100,2,0.2601,0.141963,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0165,120,120,2,0.2765,0.1684375,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0166,73,73,1,0.4595,0.0980904109589041,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0167,24,24,0,0.1933,0.1513875,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0168,119,119,2,0.2918,0.1474571428571428,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0169,45,45,0,0.168,0.08024,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0170,121,121,2,0.7198,0.151101652892562,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0171,49,49,0,0.2025,0.1216877551020408,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0172,50,50,1,0.1704,0.100236,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0173,43,43,2,0.2077,0.1018488372093023,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0174,24,24,0,0.1918,0.0981875,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0175,62,62,0,0.2393,0.1158048387096774,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0176,9,9,0,0.1234,0.0809444444444444,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0177,27,27,0,0.1907,0.1047592592592592,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0178,115,115,1,0.171,0.0505460869565217,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0179,22,22,0,0.3559,0.0524136363636363,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0180,58,58,0,0.2338,0.1265086206896551,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0181,113,113,3,0.6301,0.0668309734513274,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0182,22,22,0,0.1687,0.1145590909090909,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0183,31,31,1,0.1874,0.1086387096774193,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0184,64,64,1,0.182,0.0746734375,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0185,73,73,1,0.2165,0.1150520547945205,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0186,40,40,0,0.1843,0.0971475,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0187,115,115,0,0.2821,0.1633339130434782,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0188,72,72,0,0.2478,0.1368652777777778,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0189,12,12,0,0.167,0.0951416666666666,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0190,128,128,4,0.7969,0.13445625,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0191,67,67,2,0.6999,0.1205029850746268,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0192,106,106,2,0.2832,0.1754528301886792,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0193,84,84,3,0.2885,0.1785773809523809,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0194,119,119,4,0.2569,0.0966243697478991,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0195,30,30,1,0.1748,0.1119733333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0196,32,32,0,0.1774,0.105459375,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0197,17,17,1,0.1045,0.062935294117647,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0198,21,21,1,0.7011,0.0955047619047619,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0199,85,85,2,0.1721,0.0935317647058823,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0200,61,61,0,0.491,0.1267934426229508,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0201,121,121,2,0.5545,0.1188157024793388,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0202,140,140,3,0.8623,0.0867907142857142,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0203,17,17,0,0.1085,0.0822764705882353,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0204,86,86,5,0.2789,0.1437918604651162,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0205,39,39,0,0.1915,0.1024435897435897,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0206,20,20,0,0.1912,0.122215,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0207,41,41,0,0.1598,0.082170731707317,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0208,27,27,0,0.1818,0.0922555555555555,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0209,67,67,3,0.4777,0.1349910447761194,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0210,70,70,0,0.1586,0.0807942857142857,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0211,51,51,0,0.1838,0.0783607843137254,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0212,18,18,1,0.2001,0.1375611111111111,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0213,105,105,2,0.2937,0.1804961904761904,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0214,115,115,4,0.6477,0.1382147826086956,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0215,114,114,1,0.242,0.1468684210526315,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0216,84,84,1,0.2138,0.1188,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0217,31,31,1,0.1838,0.1197354838709677,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0218,116,116,0,0.2952,0.1641241379310344,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0219,20,20,0,0.1075,0.0386,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0220,66,66,0,0.6367,0.1706363636363636,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0221,62,62,0,0.6288,0.1669645161290322,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0222,45,45,1,0.235,0.145,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0223,84,84,2,0.5607,0.0667095238095238,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0224,39,39,0,0.4865,0.1194205128205128,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0225,68,68,2,0.6936,0.1679558823529411,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0226,102,102,5,0.5096,0.1120421568627451,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0227,28,28,0,0.1936,0.0717964285714285,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0228,49,49,1,0.1949,0.1049428571428571,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0229,47,47,0,0.192,0.0956446808510638,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0230,80,80,1,0.2545,0.138335,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0231,96,96,4,0.7157,0.1277979166666666,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0232,97,97,2,0.2951,0.1719783505154639,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0233,29,29,1,0.2189,0.1085482758620689,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0234,79,79,1,0.262,0.1386873417721519,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0235,60,60,1,0.6233,0.1079816666666666,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0236,28,28,1,0.2516,0.1248107142857142,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0237,52,52,1,0.1956,0.1157134615384615,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0238,95,95,1,0.7113,0.1995463157894736,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0239,59,59,2,0.3033,0.2056915254237288,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0240,40,40,0,0.1179,0.044625,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0241,30,30,0,0.1591,0.0953466666666666,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0242,92,92,1,0.1669,0.1006293478260869,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0243,77,77,1,0.6864,0.0646675324675324,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0244,84,84,2,0.1611,0.0970333333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0245,39,39,2,0.2114,0.0823538461538461,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0246,85,85,1,0.1965,0.0993717647058823,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0247,41,41,1,0.2747,0.1940512195121951,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0248,18,18,1,0.5092,0.0513388888888888,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0249,80,80,2,0.3263,0.18412375,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0250,90,90,3,0.2622,0.1295622222222222,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0251,91,91,1,0.1916,0.101787912087912,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0252,69,69,1,0.2188,0.1085884057971014,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0253,107,107,1,0.5016,0.1249635514018691,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0254,18,18,1,0.7375,0.0621944444444444,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0255,48,48,1,0.2014,0.1025625,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0256,58,58,2,0.2031,0.1231758620689655,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0257,137,137,3,0.2068,0.1081386861313868,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0258,76,76,1,0.2659,0.1443881578947368,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0259,105,105,4,0.2448,0.1288266666666666,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0260,14,14,1,0.4876,0.0884857142857142,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0261,35,35,1,0.1883,0.1201828571428571,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0262,53,53,1,0.247,0.1338320754716981,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0263,36,36,2,0.2051,0.1274611111111111,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0264,44,44,0,0.5238,0.0846977272727272,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0265,71,71,4,0.2051,0.1094577464788732,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0266,30,30,1,0.7073,0.09067,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0267,93,93,2,0.932,0.1411118279569892,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0268,37,37,1,0.285,0.131308108108108,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0269,109,109,0,0.2165,0.0523504587155963,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0270,128,128,3,0.1916,0.06423515625,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0271,83,83,1,0.2538,0.130667469879518,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0272,38,38,1,0.1932,0.1132921052631579,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0273,46,46,1,0.1957,0.1298086956521739,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0274,15,15,0,0.1157,0.0772933333333333,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0275,75,75,0,0.6774,0.1617733333333333,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0276,92,92,2,0.2934,0.1750576086956521,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0277,25,25,0,0.1962,0.124624,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0278,82,82,2,0.2182,0.1141597560975609,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0279,55,55,2,0.2536,0.1632727272727273,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0280,50,50,1,0.2852,0.1572879999999999,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0281,16,16,0,0.1299,0.09295625,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0282,12,12,0,0.0736,0.0546166666666666,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0283,28,28,1,0.163,0.075975,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0284,30,30,0,0.1736,0.1090266666666666,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0285,33,33,1,0.2156,0.1194848484848484,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0286,38,38,1,0.2119,0.1048552631578947,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0287,104,104,6,0.2632,0.1374509615384615,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0288,85,85,0,0.1946,0.056995294117647,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0289,49,49,1,0.2761,0.1863265306122449,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0290,123,123,1,0.6652,0.1483609756097561,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0291,32,32,1,0.2205,0.02443125,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0292,84,84,0,0.6008,0.1193583333333333,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0293,20,20,1,0.4653,0.0938099999999999,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0294,61,61,1,0.2207,0.0745163934426229,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0295,53,53,1,0.2105,0.1245433962264151,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0296,124,124,1,0.1781,0.0968637096774193,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0297,38,38,0,0.1959,0.1087736842105263,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0298,19,19,0,0.1793,0.1289,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0299,33,33,1,0.205,0.0872090909090909,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0300,50,50,1,0.1961,0.09894,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0301,39,39,0,0.7632,0.2005717948717948,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0302,120,120,5,0.2752,0.1389508333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0303,49,49,0,0.5038,0.1452489795918367,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0304,45,45,0,0.1783,0.1145355555555555,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0305,57,57,2,0.1856,0.0790263157894736,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0306,86,86,2,0.1764,0.0875232558139535,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0307,116,116,4,0.5905,0.1436215517241379,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0308,104,104,1,0.2279,0.1409134615384615,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0309,92,92,2,0.2299,0.1348663043478261,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0310,35,35,0,0.1892,0.0686314285714285,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0311,66,66,0,0.5039,0.1034045454545454,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0312,33,33,0,0.1117,0.0478212121212121,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0313,77,77,1,0.7211,0.2290272727272727,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0314,33,33,1,0.6715,0.1005060606060606,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0315,60,60,3,0.2414,0.1245449999999999,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0316,56,56,0,0.394,0.0534964285714285,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0317,17,17,1,0.1128,0.0752823529411764,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0318,26,26,0,0.1857,0.1106115384615384,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0319,111,111,1,0.2355,0.1321819819819819,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0320,43,43,0,0.4243,0.108860465116279,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0321,33,33,0,0.169,0.092630303030303,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0322,61,61,1,0.194,0.126555737704918,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0323,30,30,0,0.174,0.1075233333333333,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0324,127,127,5,0.6452,0.1205811023622047,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0325,104,104,3,0.8687,0.1479730769230769,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0326,88,88,1,0.5372,0.1552534090909091,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0327,26,26,0,0.1189,0.0747230769230769,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0328,78,78,2,0.2431,0.1213333333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0329,125,125,3,0.6747,0.1260088,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0330,30,30,0,0.1978,0.1441066666666666,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0331,9,9,0,0.1074,0.0985,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0332,94,94,2,0.3128,0.1828117021276595,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0333,18,18,0,0.1107,0.0644777777777777,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0334,25,25,0,0.1953,0.121768,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0335,26,26,1,0.7228,0.0929576923076923,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0336,117,117,3,0.2661,0.1356837606837606,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0337,66,66,1,0.7616,0.1432,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0338,129,129,0,0.1812,0.0985937984496124,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0339,100,100,2,0.2066,0.110513,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0340,86,86,2,0.2893,0.162056976744186,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0341,54,54,3,0.2235,0.1184203703703703,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0342,23,23,0,0.1408,0.0611608695652173,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0343,69,69,5,0.7233,0.1179333333333333,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0344,26,26,1,0.1843,0.1141730769230769,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0345,46,46,0,0.5294,0.0907804347826087,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0346,79,79,3,0.7496,0.1415303797468354,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0347,23,23,0,0.219,0.1300086956521739,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0348,40,40,2,0.1773,0.1232175,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0349,26,26,2,0.1632,0.096326923076923,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0350,38,38,0,0.2122,0.124328947368421,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0351,9,9,0,0.1067,0.0912777777777777,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0352,43,43,2,0.7317,0.1172697674418604,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0353,73,73,2,0.1731,0.0759287671232876,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0354,114,114,3,0.8041,0.1652307017543859,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0355,104,104,3,0.319,0.1457153846153846,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0356,78,78,1,0.3256,0.1883282051282051,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0357,26,26,0,0.187,0.1011999999999999,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0358,117,117,2,0.2606,0.1191384615384615,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0359,41,41,1,0.1651,0.0889414634146341,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0360,20,20,0,0.1637,0.08627,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0361,16,16,0,0.0585,0.00815625,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0362,18,18,0,0.1927,0.1061444444444444,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0363,14,14,0,0.1836,0.1297285714285714,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0364,117,117,5,0.2815,0.1262136752136752,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0365,18,18,0,0.1191,0.0751111111111111,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0366,25,25,1,0.686,0.076872,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0367,75,75,1,0.849,0.1582866666666666,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0368,68,68,3,0.2487,0.1714279411764706,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0369,100,100,1,0.1945,0.0950319999999999,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0370,37,37,0,0.1704,0.1040783783783783,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0371,98,98,1,0.2467,0.1375142857142857,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0372,16,16,0,0.0928,0.0820125,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0373,61,61,3,0.2578,0.1776967213114754,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0374,41,41,4,0.8084,0.1437585365853658,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0375,141,141,1,0.1629,0.0799163120567375,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0376,79,79,1,0.5983,0.1318,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0377,101,101,1,0.6359,0.1162871287128712,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0378,103,103,5,0.6413,0.1176708737864077,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0379,81,81,1,0.1879,0.0958049382716049,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0380,18,18,1,0.1891,0.09235,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0381,107,107,1,0.6403,0.129918691588785,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0382,74,74,1,0.2926,0.1469324324324324,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0383,117,117,2,0.2349,0.136976923076923,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0384,122,122,3,0.7109,0.1463155737704918,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0385,66,66,2,0.8298,0.2388818181818181,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0386,66,66,0,0.6225,0.1388272727272727,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0387,79,79,0,0.2665,0.1373493670886076,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0388,37,37,1,0.1973,0.129127027027027,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0389,28,28,1,0.1687,0.0984678571428571,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0390,51,51,1,0.8902,0.1686529411764706,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0391,94,94,1,0.2397,0.1287542553191489,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0392,41,41,1,0.1645,0.0772195121951219,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0393,127,127,1,0.6323,0.1568464566929134,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0394,22,22,0,0.1119,0.0642545454545454,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0395,90,90,1,0.1736,0.1077644444444444,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0396,123,123,1,0.2162,0.0868390243902439,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0397,17,17,0,0.1801,0.0994294117647058,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0398,27,27,0,0.1633,0.0767148148148148,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0399,47,47,2,0.6145,0.1227191489361702,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0400,62,62,1,0.5712,0.1078806451612903,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0401,116,116,2,0.897,0.2529094827586207,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0402,43,43,0,0.3214,0.1049790697674418,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0403,102,102,2,0.2074,0.1036078431372548,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0404,76,76,0,0.2371,0.1291986842105263,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0405,16,16,0,0.1812,0.1172375,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0406,59,59,1,0.5869,0.1443067796610169,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0407,85,85,0,0.1724,0.0854117647058823,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0408,92,92,1,0.2692,0.1742380434782608,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0409,30,30,1,0.1679,0.1151333333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0410,52,52,1,0.2986,0.166501923076923,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0411,32,32,1,0.2252,0.136978125,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0412,66,66,2,0.1931,0.1108742424242424,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0413,19,19,0,0.129,0.0197,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0414,32,32,2,0.5205,0.085246875,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0415,111,111,2,0.2265,0.125436036036036,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0416,48,48,1,0.2033,0.1052833333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0417,114,114,1,0.7233,0.1533342105263158,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0418,33,33,2,0.202,0.1083878787878787,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0419,105,105,5,0.1706,0.1083838095238095,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0420,11,11,0,0.1949,0.1535636363636363,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0421,24,24,0,0.199,0.1070833333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0422,59,59,3,0.2773,0.1842491525423728,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0423,49,49,0,0.2628,0.1422775510204081,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0424,110,110,1,0.3035,0.1756663636363636,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0425,91,91,1,0.6552,0.0893967032967033,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0426,111,111,2,0.2905,0.130872072072072,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0427,83,83,2,0.6817,0.1796590361445783,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0428,25,25,0,0.2001,0.116412,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0429,21,21,1,0.1383,0.0760142857142857,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0430,19,19,0,0.2078,0.154178947368421,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0431,33,33,0,0.1695,0.1054090909090909,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0432,22,22,0,0.1757,0.0919363636363636,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0433,64,64,1,0.2828,0.14955,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0434,100,100,3,0.1986,0.11857,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0435,69,69,1,0.5518,0.1271173913043478,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0436,113,113,3,0.2796,0.1689230088495575,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0437,31,31,2,0.7253,0.0761258064516128,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0438,90,90,2,0.2472,0.1318233333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0439,127,127,1,0.6233,0.1205535433070866,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0440,48,48,0,0.2027,0.10644375,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0441,49,49,0,0.2168,0.127034693877551,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0442,22,22,0,0.1624,0.1029136363636363,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0443,78,78,1,0.2781,0.1509448717948718,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0444,91,91,4,0.7769,0.1667736263736263,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0445,68,68,1,0.3269,0.1757411764705882,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0446,21,21,1,0.6658,0.0746714285714285,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0447,72,72,1,0.709,0.1262527777777777,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0448,71,71,2,0.2335,0.1383873239436619,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0449,65,65,2,0.1888,0.09872,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0450,70,70,2,0.1817,0.0770971428571428,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0451,117,117,1,0.1961,0.0908410256410256,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0452,22,22,0,0.177,0.109,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0453,134,134,3,0.208,0.0930305970149253,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0454,46,46,1,0.1722,0.0807521739130434,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0455,38,38,0,0.1797,0.0968921052631579,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0456,20,20,1,0.6845,0.050945,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0457,83,83,5,0.8707,0.2254939759036144,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0458,68,68,0,0.2739,0.1358485294117647,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0459,64,64,0,0.2636,0.130515625,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0460,24,24,0,0.1817,0.1136333333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0461,68,68,2,0.2394,0.1219441176470588,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0462,78,78,0,0.2943,0.1814423076923076,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0463,60,60,1,0.2055,0.0808366666666666,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0464,25,25,0,0.1171,0.0586639999999999,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0465,22,22,0,0.2277,0.1555454545454545,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0466,15,15,1,0.6512,0.0994466666666666,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0467,89,89,1,0.2428,0.1297696629213483,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0468,112,112,4,0.7358,0.10223125,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0469,61,61,0,0.4947,0.1398704918032786,1.5,ORANGE,High,تفعيل التبريد الاحتياطي — Backup Cooling
+S0470,32,32,1,0.1743,0.104584375,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0471,40,40,0,0.1162,0.05776,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0472,90,90,2,0.2797,0.16847,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0473,28,28,1,0.553,0.0916749999999999,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0474,123,123,2,0.1834,0.0963048780487804,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0475,81,81,1,0.5488,0.1384024691358024,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0476,131,131,3,0.5743,0.1388167938931297,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0477,12,12,0,0.1006,0.01455,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0478,126,126,3,0.2961,0.1296714285714285,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0479,73,73,3,0.1994,0.1278780821917808,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0480,40,40,0,0.183,0.11195,1.1,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0481,26,26,0,0.1734,0.133776923076923,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0482,75,75,4,0.2877,0.166096,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0483,101,101,0,0.2376,0.1419405940594059,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0484,117,117,3,0.2023,0.0970324786324786,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0485,19,19,0,0.1029,0.0675631578947368,1.0,GREEN,Low,تسليم عادي — Normal Delivery
+S0486,29,29,1,0.2294,0.1285448275862069,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0487,47,47,2,0.6882,0.2031765957446808,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0488,101,101,0,0.5882,0.1396,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0489,92,92,1,0.2091,0.1085619565217391,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0490,82,82,0,0.157,0.0710670731707317,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0491,15,15,0,0.1396,0.0847133333333333,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0492,90,90,3,0.2783,0.1490155555555555,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0493,69,69,2,0.5783,0.0976173913043478,2.5,RED,Critical,حجر صحي إجباري — Quarantine Hold
+S0494,82,82,0,0.2856,0.1326024390243902,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0495,59,59,3,0.2994,0.1448406779661017,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0496,56,56,1,0.1486,0.0937464285714285,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0497,66,66,0,0.2717,0.1135075757575757,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0498,61,61,0,0.27,0.1859967213114754,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
+S0499,123,123,2,0.2268,0.1172162601626016,1.05,YELLOW,Medium,مراقبة قياسية — Standard Watch
