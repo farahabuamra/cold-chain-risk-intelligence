@@ -19,6 +19,7 @@ Auditing my own model's output showed that **missing sensor readings were being 
 | RED shipments | 122 of 500 (24.4%) |
 | RED shipments whose RED hours are *all* on substituted readings | 39 |
 | RED shipments with RED hours on real readings only | 23 |
+| RED shipments with RED hours on both substituted and real readings | 60 (39 + 23 + 60 = 122) |
 
 The 39 is counted on the already-scored hourly table. The pipeline was **not** re-scored without the substitution, so the real effect may be larger (the EWMA carries elevated risk into later hours).
 
@@ -48,6 +49,11 @@ data/
   processed/                CSVs for Tableau / analysis
     pbi/                    star-schema CSVs (Dim_Shipment, Dim_Date, Fact_Shipment, Fact_Telemetry)
   cold_chain.duckdb         DuckDB database used by the pipeline
+scripts/
+  fetch_weather_data.py     downloads and profiles ERA5 weather JSON
+  generate_logistics_data.py synthetic shipments, telemetry and DuckDB load
+  risk_scoring.py           PTRS scoring and validation
+  output_tables.py          route and protocol tables
 analysis/
   verify_findings.py        recomputes the headline numbers from the CSVs
   verify_findings_output.txt
@@ -77,10 +83,10 @@ Rebuild it from the CSVs with `python dashboard/build_dashboard.py` (needs panda
 
 1. **Ingestion and validation:** ERA5 weather for 12 cities x 122 days (0 missing, 0 duplicates).
 2. **Synthetic logistics and cleaning:** 500 shipments, telemetry with ~2% loss; nulls are flagged, never deleted.
-3. **PTRS scoring:** 4-component score with EWMA temporal memory, validated with 8 assertions.
+3. **PTRS scoring:** 4-component score with EWMA temporal memory, validated with 6 assertions.
 4. **Output:** route risk matrix (56 routes) and operational protocol table (500 shipments).
 
-> **Pipeline scripts are not part of this snapshot.** `risk_scoring.py` (scoring) and `output_tables.py` (outputs) referenced in the logs must be added under `scripts/` before the pipeline can be re-run. Until then everything in `data/processed/` and the verification script are reproducible from the committed files.
+> Run the pipeline scripts in this order: `python scripts/fetch_weather_data.py` (weather download), `python scripts/generate_logistics_data.py` (synthetic logistics and cleaning), `python scripts/risk_scoring.py` (PTRS scoring), then `python scripts/output_tables.py` (route and protocol tables).
 
 ## Reproduce the findings
 
@@ -93,10 +99,26 @@ python dashboard/build_dashboard.py
 ## Known limitations
 
 1. **Synthetic data** (see notice above). Parameters come from published estimates and are not independently validated.
-2. **Null-substitution artifact** described in the headline finding. Ambient-temperature substitution at scoring time (`risk_scoring.py`, line 198) inflates risk for affected readings.
+2. **Null-substitution artifact** described in the headline finding. Ambient-temperature substitution at scoring time (`risk_scoring.py`, line 209) inflates risk for affected readings.
 3. **Weather window boundary:** 652 of 31,690 weather lookups failed because shipment timestamps extended past the Sep 30 weather data boundary; those readings were scored without weather input.
 4. **Single-spike sensitivity:** a shipment is classified by its worst hour, so one reading can turn a mostly normal trip RED (34 RED shipments have exactly one RED hour).
 5. **ERA5 grid snapping:** coordinates snap to the reanalysis grid (up to about 8 km), which is adequate for a regional model, not for city-district claims.
+6. Non-cold-chain (small_molecule) shipments are simulated close to ambient temperature: 98.7% of their non-missing readings fall outside 15-25 °C. Results for this group reflect the generator design, not real operations.
+7. **Fixed weather fallback:** When the weather lookup fails, the code uses fixed defaults (0.5 °C, 50% humidity, 0 radiation). If telemetry is also missing, 0.5 °C is scored as the shipment temperature.
+
+## Roadmap
+**Next: data integrity**
+- Re-score without ambient substitution and report how many shipments change category
+- Replace the fixed weather fallback and extend the weather window
+- Redesign the temperature simulation for non-cold-chain products
+**Then: model validation**
+- Compare PTRS with simple baselines (time out of range, mean kinetic temperature)
+- Sensitivity analysis on the worst-hour classification rule
+- Unit tests for the scoring functions
+**Later: expansion**
+- Product-specific stability budgets
+- A separate "data quality" flag alongside the temperature risk flag
+- Configurable parameters and automated checks on every commit
 
 ## Author
 
